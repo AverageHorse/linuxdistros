@@ -1,5 +1,6 @@
 | Название | Сайт | Основа | Страна | Описание |
 | --- | --- | --- | --- | --- |
+| Abora OS | [сайт](https://www.aboraos.org/) | NixOS | ● | [подробнее](#abora-os) |
 | ALT Linux | [сайт](https://www.basealt.ru/) | Независимый (форк Mandrake) | Россия | [подробнее](#alt-linux) |
 | AnduinOS | [сайт](https://www.anduinos.com/) | Debian, Ubuntu | Китай | [подробнее](#anduinos) |
 | antiX | [сайт](https://antixlinux.com/) | Debian (Stable) | Греция | [подробнее](#antix) |
@@ -64,6 +65,16 @@
 | Zorin OS | [сайт](https://zorin.com/os/) | Debian, Ubuntu (LTS) | Ирландия | [подробнее](#zorin-os) |
 
 ## Подробнее о дистрибутивах
+
+<details id="abora-os">
+<summary><b>Abora OS</b></summary>
+
+- **Архитектура:** x86_64
+- **Рабочий стол:** Awesome, bspwm, Budgie, Cinnamon, COSMIC, Fluxbox, GNOME, herbstluftwm, Hyprland, i3, IceWM, KDE Plasma, Lumina, LXQt, MATE, Niri, Openbox, Pantheon, Qtile, River, Sway, Xfce
+- **Категория:** Declarative, Desktop, Server
+- **Описание:** Abora OS — дистрибутив Linux на основе NixOS от студии Xeno Tech (AnimatedGTVR), делающий ставку на декларативную настройку, воспроизводимость и откат изменений. Поставляется одним универсальным установочным образом x86_64: ISO загружается в текстовый установщик (без live-сеанса), где можно выбрать один из более чем 20 рабочих столов и оконных менеджеров (GNOME, KDE Plasma, COSMIC, Hyprland, Xfce и другие), минимальную установку или собственную конфигурацию NixOS. Единая команда anix управляет обновлениями, приложениями, играми, диагностикой и восстановлением: изменения проверяются, снапшотятся и при неудаче автоматически откатываются, а anix doctor диагностирует и чинит систему. Пакеты ставятся из nixpkgs, поддерживаются Flatpak и Snap, возможны свои NixOS-флейки. Доступны стабильный канал Solstice (v4.2) и rolling-канал Edge. Бесплатно и открыто (GPL-3.0).
+
+</details>
 
 <details id="alt-linux">
 <summary><b>ALT Linux</b></summary>
