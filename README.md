@@ -64,6 +64,7 @@
 | Ultramarine Linux | [сайт](https://ultramarine-linux.org/) | Fedora | Таиланд | [подробнее](#ultramarine-linux) |
 | VailuxOS | [сайт](https://www.vailux.de/) | Debian, Ubuntu (LTS) | Германия | [подробнее](#vailuxos) |
 | Vendefoul Wolf | [сайт](https://vendefoul-wolf-linux.sourceforge.io/) | Devuan | Испания | [подробнее](#vendefoul-wolf) |
+| Vostok Linux | [сайт](https://vostoklinux.org/) | Void | ● | [подробнее](#vostok-linux) |
 | WASD | [сайт](https://wasd.run/) | Fedora (Kinoite), Bazzite | США | [подробнее](#wasd) |
 | Ximper Linux | [сайт](https://ximperlinux.ru/) | ALT | Россия | [подробнее](#ximper-linux) |
 | XPQ4 | [сайт](https://xpq4.sourceforge.io/) | Debian (Stable) | ● | [подробнее](#xpq4) |
@@ -708,6 +709,16 @@
 - **Рабочий стол:** bspwm, Budgie, Cinnamon, Enlightenment, IceWM, Katana, KDE Plasma, LXQt, SonicDE, Trinity, Xfce
 - **Категория:** Desktop, Live Medium
 - **Описание:** Vendefoul Wolf — набор легковесных дистрибутивов Linux на основе Devuan с различными популярными средами рабочего стола, включая Budgie, Cinnamon, KDE Plasma, LXQt, Trinity и Xfce. В качестве системы инициализации предлагаются SysV и runit. Среди других особенностей — браузер LibreWolf, системный установщик Calamares, магазин приложений и собственный репозиторий пакетов. Помимо основной версии проект выпускает созданные сообществом варианты с альтернативными рабочими столами и оконными менеджерами.
+
+</details>
+
+<details id="vostok-linux">
+<summary><b>Vostok Linux</b></summary>
+
+- **Архитектура:** x86_64
+- **Рабочий стол:** KDE Plasma
+- **Категория:** Desktop
+- **Описание:** Vostok Linux — независимый дистрибутив на основе Void Linux с инициализацией runit, пакетным менеджером XBPS, настроенным ядром и собственным репозиторием пакетов; распространяется как rolling-релиз и развивается одним разработчиком (David). Основная редакция Vostok Workstation построена на KDE Plasma и оснащена графическим установщиком Calamares (поддерживаются UEFI и legacy BIOS); для владельцев видеокарт NVIDIA есть отдельная редакция Workstation NVIDIA с предустановленными проприетарными драйверами, CUDA, оптимизацией под Steam и Proton и аппаратным кодированием видео. В комплекте настроенные кодеки, драйверы и браузер, а собственный репозиторий дополняет аскетичные официальные репозитории Void. ISO-образы x86_64 (версия 2.0) подписаны GPG-ключом и сопровождаются контрольными суммами SHA-256; проект бесплатный, без телеметрии и подписок, распространяется под лицензиями BSD 2-Clause и GPL.
 
 </details>
 
