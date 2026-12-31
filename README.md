@@ -1,69 +1,71 @@
-| Название | Сайт | Основа | Страна |
-| --- | --- | --- | --- |
-| ALT Linux | [сайт](https://www.basealt.ru/) | Независимый (форк Mandrake) | Россия |
-| AnduinOS | [сайт](https://www.anduinos.com/) | Debian, Ubuntu | Китай |
-| antiX | [сайт](https://antixlinux.com/) | Debian (Stable) | Греция |
-| ArchBang | [сайт](https://archbang.org/) | Arch | Канада |
-| Archcraft | [сайт](https://archcraft.io/) | Arch | Индия |
-| BigLinux | [сайт](https://www.biglinux.com.br/) | Manjaro | Бразилия |
-| BunsenLabs Linux | [сайт](https://www.bunsenlabs.org/) | Debian (Stable) | Глобальный |
-| CachyOS | [сайт](https://cachyos.org/) | Arch | Германия |
-| CentOS | [сайт](https://www.centos.org/) | Fedora, Red Hat | США |
-| d77void GNU/Linux | [сайт](https://d77void.sourceforge.io/) | Void | Португалия |
-| deepin | [сайт](https://deepin.org/) | Debian | Китай |
-| ELEGANCE | [сайт](https://tuxnmix.org/elegance/) | Arch, Manjaro | Франция |
-| elementary OS | [сайт](https://elementary.io/) | Debian, Ubuntu (LTS) | США |
-| EndeavourOS | [сайт](https://endeavouros.com/) | Arch | Нидерланды |
-| FlickOS | [сайт](https://flickos.vercel.app/) | Debian (Stable) | Филиппины |
-| Flora Linux-libre | [сайт](https://sourceforge.net/projects/flora-linux-libre/) | Debian (Stable), MX Linux | Япония |
-| Garuda Linux | [сайт](https://garudalinux.org/) | Arch | Индия |
-| GoboLinux | [сайт](https://www.gobolinux.org/) | Независимый | Бразилия |
-| LainOS | [сайт](https://lainos.net/) | Arch | США |
-| LastOSLinux | [сайт](https://sourceforge.net/projects/lastoslinux/) | Arch, CachyOS | Австралия |
-| Lilidog | [сайт](https://sourceforge.net/projects/lilidog/) | Debian (Stable) | США |
-| Linux Lite | [сайт](https://www.linuxliteos.com/) | Debian, Ubuntu (LTS) | Новая Зеландия |
-| Linux Mint | [сайт](https://linuxmint.com/) | Debian, Ubuntu (LTS) | Ирландия |
-| Logilocky AI Linux | [сайт](https://nixovena.org/logilocky/) | ● | ● |
-| Lumina Linux | [сайт](https://luminalinux.org/) | ● | ● |
-| Mabox Linux | [сайт](https://maboxlinux.org/) | Arch, Manjaro | Польша |
-| Manjaro Linux | [сайт](https://manjaro.org/) | Arch | Австрия, Франция, Германия |
-| Maze Linux | [сайт](https://mazelinux.berkkucukk.com.tr/) | ● | ● |
-| Melawy Linux | [сайт](https://melawy.ru/) | Arch | Россия |
-| MX Linux | [сайт](https://mxlinux.org/) | Debian (Stable), antiX | Греция, США |
-| NawaOS | [сайт](https://nawaos.com/) | Debian (Stable) | Бахрейн |
-| Nebula Linux | [Github](https://nebula-linux-os.github.io/Nebula-Linux/) | Arch, Debian (Stable) | Индия |
-| Neko-Void | [сайт](https://neko-void.sourceforge.io/) | Void | Венесуэла |
-| Nightframe Linux | [сайт](https://nightframe.site/) | ● | ● |
-| Nobara Project | [сайт](https://nobaraproject.org/) | Fedora | США |
-| Nyarch Linux | [сайт](https://nyarchlinux.moe/) | Arch | Италия |
-| Omarchy | [сайт](https://omarchy.org/) | Arch | Дания |
-| OmegaLinux | [Github](https://omega-linux.github.io/page/) | Arch, Debian, Ubuntu (LTS) | Чили |
-| Oreon | [сайт](https://oreonhq.com/) | AlmaLinux | США |
-| PimersusOS | [сайт](https://pimersusos.sourceforge.io/) | Debian (Stable), MX Linux | Колумбия |
-| Pop!_OS | [сайт](https://system76.com/pop) | Debian, Ubuntu (LTS) | США |
-| Q4OS | [сайт](https://q4os.org/) | Debian (Stable) | Чехия |
-| Qubes OS | [сайт](https://qubes-os.org/) | Debian, Fedora | Польша |
-| RED OS | [сайт](https://redos.red-soft.ru/product/red-os/) | Независимый | Россия |
-| ROSA | [сайт](https://www.rosalinux.ru/) | Независимый (форк Mandrake) | Россия |
-| Shebang | [Github](https://shebang-linux.github.io/) | Arch, Artix | Глобальный |
-| Spaced Linux | [сайт](https://spacedlinux.com/) | Devuan (Unstable) | США |
-| Super Lite Linux | [сайт](https://gnu-super-lite-linux.sourceforge.io/) | Debian (Stable), antiX | ● |
-| SweetPotatoOs | [сайт](https://sweetpotatos.sourceforge.io/) | Arch | Франция |
-| ThorOS | [сайт](https://www.yggdrasilai.org/) | Debian (Stable) | США |
-| TileOS | [сайт](https://tile-os.com/) | Debian (Stable) | Россия |
-| TROMjaro | [сайт](https://www.tromjaro.com/) | Arch, Manjaro | Испания |
-| TUXEDO OS | [сайт](https://www.tuxedocomputers.com/os) | Debian (Testing), Ubuntu (LTS) | Германия |
-| Ultramarine Linux | [сайт](https://ultramarine-linux.org/) | Fedora | Тайланд |
-| VailuxOS | [сайт](https://www.vailux.de/) | Debian, Ubuntu (LTS) | Германия |
-| Vendefoul Wolf | [сайт](https://vendefoul-wolf-linux.sourceforge.io/) | Devuan | Испания |
-| WASD | [сайт](https://wasd.run/) | ● | ● |
-| Ximper Linux | [сайт](https://ximperlinux.ru/) | ALT | Россия |
-| XPQ4 | [сайт](https://xpq4.sourceforge.io/) | Debian (Stable) | ● |
-| Zorin OS | [сайт](https://zorin.com/os/) | Debian, Ubuntu (LTS) | Ирландия |
+| Название | Сайт | Основа | Страна | Описание |
+| --- | --- | --- | --- | --- |
+| ALT Linux | [сайт](https://www.basealt.ru/) | Независимый (форк Mandrake) | Россия | [подробнее](#alt-linux) |
+| AnduinOS | [сайт](https://www.anduinos.com/) | Debian, Ubuntu | Китай | [подробнее](#anduinos) |
+| antiX | [сайт](https://antixlinux.com/) | Debian (Stable) | Греция | [подробнее](#antix) |
+| ArchBang | [сайт](https://archbang.org/) | Arch Linux | Канада | [подробнее](#archbang) |
+| Archcraft | [сайт](https://archcraft.io/) | Arch Linux | Индия | [подробнее](#archcraft) |
+| BigLinux | [сайт](https://www.biglinux.com.br/) | Manjaro | Бразилия | [подробнее](#biglinux) |
+| BunsenLabs Linux | [сайт](https://www.bunsenlabs.org/) | Debian (Stable) | Глобальный | [подробнее](#bunsenlabs-linux) |
+| CachyOS | [сайт](https://cachyos.org/) | Arch Linux | Германия | [подробнее](#cachyos) |
+| CentOS | [сайт](https://www.centos.org/) | Fedora, Red Hat | США | [подробнее](#centos) |
+| d77void GNU/Linux | [сайт](https://d77void.sourceforge.io/) | Void | Португалия | [подробнее](#d77void-gnu-linux) |
+| deepin | [сайт](https://deepin.org/) | Debian | Китай | [подробнее](#deepin) |
+| ELEGANCE | [сайт](https://tuxnmix.org/elegance/) | Arch Linux, Manjaro | Франция | [подробнее](#elegance) |
+| elementary OS | [сайт](https://elementary.io/) | Debian, Ubuntu (LTS) | США | [подробнее](#elementary-os) |
+| EndeavourOS | [сайт](https://endeavouros.com/) | Arch Linux | Нидерланды | [подробнее](#endeavouros) |
+| FlickOS | [сайт](https://flickos.vercel.app/) | Debian (Stable) | Филиппины | [подробнее](#flickos) |
+| Flora Linux-libre | [сайт](https://sourceforge.net/projects/flora-linux-libre/) | Debian (Stable), MX Linux | Япония | [подробнее](#flora-linux-libre) |
+| FurrOS | [сайт](https://furros.xyz/) | Arch Linux | Россия | [подробнее](#furros) |
+| Garuda Linux | [сайт](https://garudalinux.org/) | Arch Linux | Индия | [подробнее](#garuda-linux) |
+| GleamOS | [Github](https://spidermonkey1234.github.io/gleam-os/) | Debian (Stable) | США | [подробнее](#gleamos) |
+| GoboLinux | [сайт](https://www.gobolinux.org/) | Независимый | Бразилия | [подробнее](#gobolinux) |
+| LainOS | [сайт](https://lainos.net/) | Arch Linux | США | [подробнее](#lainos) |
+| LastOSLinux | [сайт](https://sourceforge.net/projects/lastoslinux/) | Arch Linux, CachyOS | Австралия | [подробнее](#lastoslinux) |
+| Lilidog | [сайт](https://sourceforge.net/projects/lilidog/) | Debian (Stable) | США | [подробнее](#lilidog) |
+| Linux Lite | [сайт](https://www.linuxliteos.com/) | Debian, Ubuntu (LTS) | Новая Зеландия | [подробнее](#linux-lite) |
+| Linux Mint | [сайт](https://linuxmint.com/) | Debian, Ubuntu (LTS) | Ирландия | [подробнее](#linux-mint) |
+| Logilocky AI Linux | [сайт](https://nixovena.org/logilocky/) | ● | ● | [подробнее](#logilocky-ai-linux) |
+| Lumina Linux | [сайт](https://luminalinux.org/) | ● | ● | [подробнее](#lumina-linux) |
+| Mabox Linux | [сайт](https://maboxlinux.org/) | Arch Linux, Manjaro | Польша | [подробнее](#mabox-linux) |
+| Manjaro Linux | [сайт](https://manjaro.org/) | Arch Linux | Австрия, Франция, Германия | [подробнее](#manjaro-linux) |
+| Maze Linux | [сайт](https://mazelinux.berkkucukk.com.tr/) | ● | ● | [подробнее](#maze-linux) |
+| Melawy Linux | [сайт](https://melawy.ru/) | Arch Linux | Россия | [подробнее](#melawy-linux) |
+| MX Linux | [сайт](https://mxlinux.org/) | Debian (Stable), antiX | Греция, США | [подробнее](#mx-linux) |
+| NawaOS | [сайт](https://nawaos.com/) | Debian (Stable) | Бахрейн | [подробнее](#nawaos) |
+| Nebula Linux | [Github](https://nebula-linux-os.github.io/Nebula-Linux/) | Arch Linux, Debian (Stable) | Индия | [подробнее](#nebula-linux) |
+| Neko-Void | [сайт](https://neko-void.sourceforge.io/) | Void | Венесуэла | [подробнее](#neko-void) |
+| Nightframe Linux | [сайт](https://nightframe.site/) | ● | ● | [подробнее](#nightframe-linux) |
+| Nobara Project | [сайт](https://nobaraproject.org/) | Fedora | США | [подробнее](#nobara-project) |
+| Nyarch Linux | [сайт](https://nyarchlinux.moe/) | Arch Linux | Италия | [подробнее](#nyarch-linux) |
+| Omarchy | [сайт](https://omarchy.org/) | Arch Linux | Дания | [подробнее](#omarchy) |
+| OmegaLinux | [Github](https://omega-linux.github.io/page/) | Arch Linux, Debian, Ubuntu (LTS) | Чили | [подробнее](#omegalinux) |
+| Oreon | [сайт](https://oreonhq.com/) | AlmaLinux | США | [подробнее](#oreon) |
+| PimersusOS | [сайт](https://pimersusos.sourceforge.io/) | Debian (Stable), MX Linux | Колумбия | [подробнее](#pimersusos) |
+| Pop!_OS | [сайт](https://system76.com/pop) | Debian, Ubuntu (LTS) | США | [подробнее](#pop-os) |
+| Q4OS | [сайт](https://q4os.org/) | Debian (Stable) | Чехия | [подробнее](#q4os) |
+| Qubes OS | [сайт](https://qubes-os.org/) | Debian, Fedora | Польша | [подробнее](#qubes-os) |
+| RED OS | [сайт](https://redos.red-soft.ru/product/red-os/) | Независимый | Россия | [подробнее](#red-os) |
+| ROSA | [сайт](https://www.rosalinux.ru/) | Независимый (форк Mandrake) | Россия | [подробнее](#rosa) |
+| Shebang | [Github](https://shebang-linux.github.io/) | Arch Linux, Artix | Глобальный | [подробнее](#shebang) |
+| Spaced Linux | [сайт](https://spacedlinux.com/) | Devuan (Unstable) | США | [подробнее](#spaced-linux) |
+| Super Lite Linux | [сайт](https://gnu-super-lite-linux.sourceforge.io/) | Debian (Stable), antiX | ● | [подробнее](#super-lite-linux) |
+| SweetPotatoOs | [сайт](https://sweetpotatos.sourceforge.io/) | Arch Linux | Франция | [подробнее](#sweetpotatoos) |
+| ThorOS | [сайт](https://www.yggdrasilai.org/) | Debian (Stable) | США | [подробнее](#thoros) |
+| TileOS | [сайт](https://tile-os.com/) | Debian (Stable) | Россия | [подробнее](#tileos) |
+| TROMjaro | [сайт](https://www.tromjaro.com/) | Arch Linux, Manjaro | Испания | [подробнее](#tromjaro) |
+| TUXEDO OS | [сайт](https://www.tuxedocomputers.com/os) | Debian (Testing), Ubuntu (LTS) | Германия | [подробнее](#tuxedo-os) |
+| Ultramarine Linux | [сайт](https://ultramarine-linux.org/) | Fedora | Тайланд | [подробнее](#ultramarine-linux) |
+| VailuxOS | [сайт](https://www.vailux.de/) | Debian, Ubuntu (LTS) | Германия | [подробнее](#vailuxos) |
+| Vendefoul Wolf | [сайт](https://vendefoul-wolf-linux.sourceforge.io/) | Devuan | Испания | [подробнее](#vendefoul-wolf) |
+| WASD | [сайт](https://wasd.run/) | ● | ● | [подробнее](#wasd) |
+| Ximper Linux | [сайт](https://ximperlinux.ru/) | ALT | Россия | [подробнее](#ximper-linux) |
+| XPQ4 | [сайт](https://xpq4.sourceforge.io/) | Debian (Stable) | ● | [подробнее](#xpq4) |
+| Zorin OS | [сайт](https://zorin.com/os/) | Debian, Ubuntu (LTS) | Ирландия | [подробнее](#zorin-os) |
 
 ## Подробнее о дистрибутивах
 
-<details>
+<details id="alt-linux">
 <summary><b>ALT Linux</b></summary>
 
 - **Архитектура:** aarch64, armhf, i586, mipsel, ppc64el, riscv64, x86_64
@@ -73,7 +75,7 @@
 
 </details>
 
-<details>
+<details id="anduinos">
 <summary><b>AnduinOS</b></summary>
 
 - **Архитектура:** x86_64
@@ -83,7 +85,7 @@
 
 </details>
 
-<details>
+<details id="antix">
 <summary><b>antiX</b></summary>
 
 - **Архитектура:** i686, x86_64
@@ -93,7 +95,7 @@
 
 </details>
 
-<details>
+<details id="archbang">
 <summary><b>ArchBang</b></summary>
 
 - **Архитектура:** x86_64
@@ -103,17 +105,17 @@
 
 </details>
 
-<details>
+<details id="archcraft">
 <summary><b>Archcraft</b></summary>
 
 - **Архитектура:** x86_64
 - **Рабочий стол:** bspwm, MATE, Openbox
 - **Категория:** Desktop, Live Medium
-- **Описание:** Archcraft — минимальный дистрибутив Linux, основанный на Arch Linux. Проект предоставляет графический пользовательский интерфейс с использованием минимального количества оконных менеджеров вместо полнофункциональных сред рабочего стола. Archcraft устанавливается с помощью системного установщика Calamares и включает в себя менеджер пакетов yay для облегчения извлечения программного обеспечения из репозитория пользователей Arch.
+- **Описание:** Archcraft — минимальный дистрибутив Linux, основанный на Arch Linux. Проект предоставляет графический пользовательский интерфейс с использованием минимального количества оконных менеджеров вместо полнофункциональных сред рабочего стола. Archcraft устанавливается с помощью системного установщика Calamares и включает в себя менеджер пакетов yay для облегчения извлечения программного обеспечения из репозитория пользователей Arch Linux.
 
 </details>
 
-<details>
+<details id="biglinux">
 <summary><b>BigLinux</b></summary>
 
 - **Архитектура:** x86_64
@@ -123,7 +125,7 @@
 
 </details>
 
-<details>
+<details id="bunsenlabs-linux">
 <summary><b>BunsenLabs Linux</b></summary>
 
 - **Архитектура:** x86_64
@@ -133,7 +135,7 @@
 
 </details>
 
-<details>
+<details id="cachyos">
 <summary><b>CachyOS</b></summary>
 
 - **Архитектура:** x86_64, x86-64-v3
@@ -143,7 +145,7 @@
 
 </details>
 
-<details>
+<details id="centos">
 <summary><b>CentOS</b></summary>
 
 - **Архитектура:** aarch64, ppc64le, x86_64, x86-64-v2
@@ -153,7 +155,7 @@
 
 </details>
 
-<details>
+<details id="d77void-gnu-linux">
 <summary><b>d77void GNU/Linux</b></summary>
 
 - **Архитектура:** x86_64
@@ -163,7 +165,7 @@
 
 </details>
 
-<details>
+<details id="deepin">
 <summary><b>deepin</b></summary>
 
 - **Архитектура:** aarch64, loongarch64, riscv, x86_64
@@ -173,7 +175,7 @@
 
 </details>
 
-<details>
+<details id="elegance">
 <summary><b>ELEGANCE</b></summary>
 
 - **Архитектура:** x86_64
@@ -183,7 +185,7 @@
 
 </details>
 
-<details>
+<details id="elementary-os">
 <summary><b>elementary OS</b></summary>
 
 - **Архитектура:** x86_64
@@ -193,17 +195,17 @@
 
 </details>
 
-<details>
+<details id="endeavouros">
 <summary><b>EndeavourOS</b></summary>
 
 - **Архитектура:** aarch64, x86_64
 - **Рабочий стол:** Budgie, Cinnamon, GNOME, i3, KDE Plasma, LXQt, MATE, Xfce
 - **Категория:** Desktop, Live Medium, Raspberry Pi
-- **Описание:** EndeavourOS — это дистрибутив Linux с непрерывным релизом, основанный на Arch Linux. Цель проекта — стать духовным преемником Antergos, предоставив простую в настройке и предварительно настроенную среду рабочего стола на базе Arch. EndeavourOS предлагает варианты установки как в автономном, так и в онлайн-режиме. Автономный установщик Calamares по умолчанию использует рабочий стол KDE Plasma. Онлайн-установщик может устанавливать дополнительные программные компоненты, включая большинство популярных сред рабочего стола.
+- **Описание:** EndeavourOS — это дистрибутив Linux с непрерывным релизом, основанный на Arch Linux. Цель проекта — стать духовным преемником Antergos, предоставив простую в настройке и предварительно настроенную среду рабочего стола на базе Arch Linux. EndeavourOS предлагает варианты установки как в автономном, так и в онлайн-режиме. Автономный установщик Calamares по умолчанию использует рабочий стол KDE Plasma. Онлайн-установщик может устанавливать дополнительные программные компоненты, включая большинство популярных сред рабочего стола.
 
 </details>
 
-<details>
+<details id="flickos">
 <summary><b>FlickOS</b></summary>
 
 - **Архитектура:** x86_64
@@ -213,7 +215,7 @@
 
 </details>
 
-<details>
+<details id="flora-linux-libre">
 <summary><b>Flora Linux-libre</b></summary>
 
 - **Архитектура:** x86_64
@@ -223,7 +225,17 @@
 
 </details>
 
-<details>
+<details id="furros">
+<summary><b>FurrOS</b></summary>
+
+- **Архитектура:** x86_64
+- **Рабочий стол:** Awesome, bspwm, Budgie, Cinnamon, COSMIC, Deepin, GNOME, Hyprland, i3, KDE Plasma, LXQt, MATE, Niri, Qtile, Sway, Xfce
+- **Категория:** Beginners, Desktop, Live Medium
+- **Описание:** FurrOS — дистрибутив Linux на основе Arch Linux для ПК x86_64, бесплатный и без телеметрии. Запускается в режиме Live, где можно проверить оборудование и выбрать один из 17 вариантов рабочего окружения (включая установку без графики). В комплекте собственный установщик с маскотом Лапой, встроенная «Школа Лапы» — 42 главы обучения с тестами и терминалом-песочницей, живые обои и Центр управления. Доступны два образа: Arch Lite для сетевой установки с выбором рабочего стола и приложений и Arch Offline с Xfce и Firefox без подключения к сети; при установке можно выбрать одно из четырёх ядер — Linux, Zen, LTS или CachyOS.
+
+</details>
+
+<details id="garuda-linux">
 <summary><b>Garuda Linux</b></summary>
 
 - **Архитектура:** x86_64
@@ -233,7 +245,17 @@
 
 </details>
 
-<details>
+<details id="gleamos">
+<summary><b>GleamOS</b></summary>
+
+- **Архитектура:** x86_64
+- **Рабочий стол:** Cutefish
+- **Категория:** Beginners, Desktop, Live Medium, Old Computers
+- **Описание:** GleamOS — дистрибутив Linux на основе Debian 13 (Trixie) с рабочим столом Cutefish на Wayland, созданный студией Gleam Studios. Ориентирован на старые и маломощные ПК: заявлено около 350 МБ ОЗУ в простое и работа на компьютерах с 2 ГБ памяти, BIOS и UEFI Secure Boot; на старых GPU автоматически включается облегчённый режим. Оформление «Liquid Glass» с полупрозрачными панелями, доком и поиском Spotlight, 31 обои 4K (в том числе живые видеообои) и собственные приложения на C/GTK3: магазин Gleam Store, обновлятор Gleam Updater с OTA-обновлениями и откатом, Gleam Wallpaper Studio и другие. Для запуска приложений из других экосистем встроены Wine 10 (Windows .exe/.msi), Waydroid (Android .apk) и Darling (macOS .dmg, предпросмотр), а также APT и Flathub. Доступен Live-образ USB размером 1,85 ГБ для x86_64; проект бесплатный и открытый (лицензия MIT), без телеметрии.
+
+</details>
+
+<details id="gobolinux">
 <summary><b>GoboLinux</b></summary>
 
 - **Архитектура:** x86_65
@@ -243,7 +265,7 @@
 
 </details>
 
-<details>
+<details id="lainos">
 <summary><b>LainOS</b></summary>
 
 - **Архитектура:** x86_64
@@ -253,7 +275,7 @@
 
 </details>
 
-<details>
+<details id="lastoslinux">
 <summary><b>LastOSLinux</b></summary>
 
 - **Архитектура:** x86_64
@@ -263,7 +285,7 @@
 
 </details>
 
-<details>
+<details id="lilidog">
 <summary><b>Lilidog</b></summary>
 
 - **Архитектура:** x86_64
@@ -273,7 +295,7 @@
 
 </details>
 
-<details>
+<details id="linux-lite">
 <summary><b>Linux Lite</b></summary>
 
 - **Архитектура:** x86_64
@@ -283,7 +305,7 @@
 
 </details>
 
-<details>
+<details id="linux-mint">
 <summary><b>Linux Mint</b></summary>
 
 - **Архитектура:** i686, x86_64
@@ -293,7 +315,7 @@
 
 </details>
 
-<details>
+<details id="logilocky-ai-linux">
 <summary><b>Logilocky AI Linux</b></summary>
 
 - **Архитектура:** ●
@@ -303,7 +325,7 @@
 
 </details>
 
-<details>
+<details id="lumina-linux">
 <summary><b>Lumina Linux</b></summary>
 
 - **Архитектура:** ●
@@ -313,7 +335,7 @@
 
 </details>
 
-<details>
+<details id="mabox-linux">
 <summary><b>Mabox Linux</b></summary>
 
 - **Архитектура:** x86_64
@@ -323,7 +345,7 @@
 
 </details>
 
-<details>
+<details id="manjaro-linux">
 <summary><b>Manjaro Linux</b></summary>
 
 - **Архитектура:** x86_64
@@ -333,27 +355,27 @@
 
 </details>
 
-<details>
+<details id="maze-linux">
 <summary><b>Maze Linux</b></summary>
 
 - **Архитектура:** ●
 - **Рабочий стол:** ●
 - **Категория:** ●
-- **Описание:** Maze Linux — это настольный компьютер, ориентированный на безопасность, конфиденциальность и искусственный интеллект, созданный на базе Arch. Он поставляется с полностью защищенным рабочим столом KDE Plasma Wayland — защитными инструментами, инструментами анонимности и уже настроенным и включенным локальным искусственным интеллектом. Сборка не требуется.
+- **Описание:** Maze Linux — это настольный компьютер, ориентированный на безопасность, конфиденциальность и искусственный интеллект, созданный на базе Arch Linux. Он поставляется с полностью защищенным рабочим столом KDE Plasma Wayland — защитными инструментами, инструментами анонимности и уже настроенным и включенным локальным искусственным интеллектом. Сборка не требуется.
 
 </details>
 
-<details>
+<details id="melawy-linux">
 <summary><b>Melawy Linux</b></summary>
 
 - **Архитектура:** x86_64
 - **Рабочий стол:** KDE Plasma
 - **Категория:** Desktop, Live Medium
-- **Описание:** Melawy Linux — это дистрибутив Linux для настольных ПК на базе Arch, в котором в качестве предпочтительного рабочего стола используется настраиваемая KDE Plasma. Он использует альтернативное ядро XanMod Linux, разработанное для повышения производительности и отзывчивости. Некоторые из функций дистрибутива включают установщик Calamares, специально разработанный менеджер загрузки rEFInd, загрузочный экран Plymouth и менеджер входа в систему рабочего стола Simple Desktop Display Manager (SDDM). Melawy Linux доступен в редакциях «Base» и «Developer».
+- **Описание:** Melawy Linux — это дистрибутив Linux для настольных ПК на базе Arch Linux, в котором в качестве предпочтительного рабочего стола используется настраиваемая KDE Plasma. Он использует альтернативное ядро XanMod Linux, разработанное для повышения производительности и отзывчивости. Некоторые из функций дистрибутива включают установщик Calamares, специально разработанный менеджер загрузки rEFInd, загрузочный экран Plymouth и менеджер входа в систему рабочего стола Simple Desktop Display Manager (SDDM). Melawy Linux доступен в редакциях «Base» и «Developer».
 
 </details>
 
-<details>
+<details id="mx-linux">
 <summary><b>MX Linux</b></summary>
 
 - **Архитектура:** armhf, x86_64
@@ -363,7 +385,7 @@
 
 </details>
 
-<details>
+<details id="nawaos">
 <summary><b>NawaOS</b></summary>
 
 - **Архитектура:** x86_64
@@ -373,7 +395,7 @@
 
 </details>
 
-<details>
+<details id="nebula-linux">
 <summary><b>Nebula Linux</b></summary>
 
 - **Архитектура:** x86_64
@@ -383,7 +405,7 @@
 
 </details>
 
-<details>
+<details id="neko-void">
 <summary><b>Neko-Void</b></summary>
 
 - **Архитектура:** x86_64
@@ -393,7 +415,7 @@
 
 </details>
 
-<details>
+<details id="nightframe-linux">
 <summary><b>Nightframe Linux</b></summary>
 
 - **Архитектура:** ●
@@ -403,7 +425,7 @@
 
 </details>
 
-<details>
+<details id="nobara-project">
 <summary><b>Nobara Project</b></summary>
 
 - **Архитектура:** x86_64
@@ -413,37 +435,37 @@
 
 </details>
 
-<details>
+<details id="nyarch-linux">
 <summary><b>Nyarch Linux</b></summary>
 
 - **Архитектура:** x86_64
 - **Рабочий стол:** GNOME, KDE Plasma
 - **Категория:** Desktop, Live Medium
-- **Описание:** Nyarch Linux — это дистрибутив Linux на базе Arch с непрерывным релизом, предназначенный для «малышей» или неяпонцев, интересующихся аниме, мангой, косплеем и другими аспектами японской культуры. Некоторые из пользовательских функций дистрибутива включают «Catgirl Downloader», который загружает случайные фотографии милых девушек-кошек, «Nyarch Assistant», цифровой компаньон, который помогает с рядом вычислительных и реальных задач, «Material UwU», который служит в качестве обоев рабочего стола и средства выбора темы, а также «Nyarch Customize», инструмент для упрощения настройки макета рабочего стола и анимации. Помимо стандартной версии, проект также предоставляет специальный вариант с предварительно настроенными фирменными драйверами дисплея NVIDIA; оба поставляются с рабочим столом GNOME.
+- **Описание:** Nyarch Linux — это дистрибутив Linux на базе Arch Linux с непрерывным релизом, предназначенный для «малышей» или неяпонцев, интересующихся аниме, мангой, косплеем и другими аспектами японской культуры. Некоторые из пользовательских функций дистрибутива включают «Catgirl Downloader», который загружает случайные фотографии милых девушек-кошек, «Nyarch Assistant», цифровой компаньон, который помогает с рядом вычислительных и реальных задач, «Material UwU», который служит в качестве обоев рабочего стола и средства выбора темы, а также «Nyarch Customize», инструмент для упрощения настройки макета рабочего стола и анимации. Помимо стандартной версии, проект также предоставляет специальный вариант с предварительно настроенными фирменными драйверами дисплея NVIDIA; оба поставляются с рабочим столом GNOME.
 
 </details>
 
-<details>
+<details id="omarchy">
 <summary><b>Omarchy</b></summary>
 
 - **Архитектура:** x86_64
 - **Рабочий стол:** Hyprland
 - **Категория:** Desktop, Immutable, Large Language Model
-- **Описание:** Omarchy — это дистрибутив Linux на базе Arch, включающий оконный менеджер Hyprland Tiling. Он поставляется с тем, что необходимо современному разработчику программного обеспечения для немедленной продуктивной работы, включая Neovim, Spotify, Chromium, Typora, Alacritty, LibreOffice и Zoom. Дистрибутив загружается в системный установщик текстового режима, который загружает последние пакеты из репозиториев Arch Linux во время установки для создания полноценного рабочего стола Hyprland.
+- **Описание:** Omarchy — это дистрибутив Linux на базе Arch Linux, включающий оконный менеджер Hyprland Tiling. Он поставляется с тем, что необходимо современному разработчику программного обеспечения для немедленной продуктивной работы, включая Neovim, Spotify, Chromium, Typora, Alacritty, LibreOffice и Zoom. Дистрибутив загружается в системный установщик текстового режима, который загружает последние пакеты из репозиториев Arch Linux во время установки для создания полноценного рабочего стола Hyprland.
 
 </details>
 
-<details>
+<details id="omegalinux">
 <summary><b>OmegaLinux</b></summary>
 
 - **Архитектура:** x86_64
 - **Рабочий стол:** LXDE
 - **Категория:** Desktop, Live Medium, Old Computers
-- **Описание:** OmegaLinux — это дистрибутив Linux на базе Arch с плавающим релизом и облегченным рабочим столом LXDE. Подходит для установки на старые компьютеры с объемом памяти всего 1 ГБ. Первоначально OmegaLinux был основан на Lubuntu, но в феврале 2026 года был перестроен на базе Arch Linux.
+- **Описание:** OmegaLinux — это дистрибутив Linux на базе Arch Linux с плавающим релизом и облегченным рабочим столом LXDE. Подходит для установки на старые компьютеры с объемом памяти всего 1 ГБ. Первоначально OmegaLinux был основан на Lubuntu, но в феврале 2026 года был перестроен на базе Arch Linux.
 
 </details>
 
-<details>
+<details id="oreon">
 <summary><b>Oreon</b></summary>
 
 - **Архитектура:** aarch64, x86_64
@@ -453,7 +475,7 @@
 
 </details>
 
-<details>
+<details id="pimersusos">
 <summary><b>PimersusOS</b></summary>
 
 - **Архитектура:** x86_64
@@ -463,7 +485,7 @@
 
 </details>
 
-<details>
+<details id="pop-os">
 <summary><b>Pop!_OS</b></summary>
 
 - **Архитектура:** aarch64, x86_64
@@ -473,7 +495,7 @@
 
 </details>
 
-<details>
+<details id="q4os">
 <summary><b>Q4OS</b></summary>
 
 - **Архитектура:** i686, x86_64
@@ -483,7 +505,7 @@
 
 </details>
 
-<details>
+<details id="qubes-os">
 <summary><b>Qubes OS</b></summary>
 
 - **Архитектура:** x86_64
@@ -493,7 +515,7 @@
 
 </details>
 
-<details>
+<details id="red-os">
 <summary><b>RED OS</b></summary>
 
 - **Архитектура:** aarch64, x86_64
@@ -503,7 +525,7 @@
 
 </details>
 
-<details>
+<details id="rosa">
 <summary><b>ROSA</b></summary>
 
 - **Архитектура:** x86_64
@@ -513,7 +535,7 @@
 
 </details>
 
-<details>
+<details id="shebang">
 <summary><b>Shebang</b></summary>
 
 - **Архитектура:** x86_64
@@ -523,7 +545,7 @@
 
 </details>
 
-<details>
+<details id="spaced-linux">
 <summary><b>Spaced Linux</b></summary>
 
 - **Архитектура:** x86_64
@@ -533,7 +555,7 @@
 
 </details>
 
-<details>
+<details id="super-lite-linux">
 <summary><b>Super Lite Linux</b></summary>
 
 - **Архитектура:** x86_64
@@ -543,17 +565,17 @@
 
 </details>
 
-<details>
+<details id="sweetpotatoos">
 <summary><b>SweetPotatoOs</b></summary>
 
 - **Архитектура:** x86_64
 - **Рабочий стол:** Sway, Swirl
 - **Категория:** Desktop, Live Medium, Old Computers
-- **Описание:** SweetPotatOs — это облегчённый дистрибутив Linux на основе Arch, разработанный специально для старых компьютеров. Он использует композитный менеджер окон Wayland под названием Swirl (форк Sway и Scroll) с компоновкой, вдохновлённой niri. Дистрибутив можно установить на жёсткий диск с помощью системного установщика Calamares. В стандартной комплектации SweetPotatOs включает ряд популярных приложений, в том числе веб-браузер Firefox, графический редактор Gimp и торрент-клиент Transmission. В дистрибутив также входит Shelly — утилита для графического управления пакетами.
+- **Описание:** SweetPotatOs — это облегчённый дистрибутив Linux на основе Arch Linux, разработанный специально для старых компьютеров. Он использует композитный менеджер окон Wayland под названием Swirl (форк Sway и Scroll) с компоновкой, вдохновлённой niri. Дистрибутив можно установить на жёсткий диск с помощью системного установщика Calamares. В стандартной комплектации SweetPotatOs включает ряд популярных приложений, в том числе веб-браузер Firefox, графический редактор Gimp и торрент-клиент Transmission. В дистрибутив также входит Shelly — утилита для графического управления пакетами.
 
 </details>
 
-<details>
+<details id="thoros">
 <summary><b>ThorOS</b></summary>
 
 - **Архитектура:** x86_64
@@ -563,7 +585,7 @@
 
 </details>
 
-<details>
+<details id="tileos">
 <summary><b>TileOS</b></summary>
 
 - **Архитектура:** x86_64
@@ -573,7 +595,7 @@
 
 </details>
 
-<details>
+<details id="tromjaro">
 <summary><b>TROMjaro</b></summary>
 
 - **Архитектура:** x86_64
@@ -583,7 +605,7 @@
 
 </details>
 
-<details>
+<details id="tuxedo-os">
 <summary><b>TUXEDO OS</b></summary>
 
 - **Архитектура:** x86_64
@@ -593,7 +615,7 @@
 
 </details>
 
-<details>
+<details id="ultramarine-linux">
 <summary><b>Ultramarine Linux</b></summary>
 
 - **Архитектура:** x86_64
@@ -603,7 +625,7 @@
 
 </details>
 
-<details>
+<details id="vailuxos">
 <summary><b>VailuxOS</b></summary>
 
 - **Архитектура:** x86_64
@@ -613,7 +635,7 @@
 
 </details>
 
-<details>
+<details id="vendefoul-wolf">
 <summary><b>Vendefoul Wolf</b></summary>
 
 - **Архитектура:** x86_64
@@ -623,7 +645,7 @@
 
 </details>
 
-<details>
+<details id="wasd">
 <summary><b>WASD</b></summary>
 
 - **Архитектура:** x86_64
@@ -633,7 +655,7 @@
 
 </details>
 
-<details>
+<details id="ximper-linux">
 <summary><b>Ximper Linux</b></summary>
 
 - **Архитектура:** x86_64
@@ -643,7 +665,7 @@
 
 </details>
 
-<details>
+<details id="xpq4">
 <summary><b>XPQ4</b></summary>
 
 - **Архитектура:** x86_64
@@ -653,7 +675,7 @@
 
 </details>
 
-<details>
+<details id="zorin-os">
 <summary><b>Zorin OS</b></summary>
 
 - **Архитектура:** x86_64
