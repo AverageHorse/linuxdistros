@@ -12,6 +12,7 @@
 | CentOS | [сайт](https://www.centos.org/) | Fedora, Red Hat | США | [подробнее](#centos) |
 | d77void GNU/Linux | [сайт](https://d77void.sourceforge.io/) | Void | Португалия | [подробнее](#d77void-gnu-linux) |
 | deepin | [сайт](https://deepin.org/) | Debian | Китай | [подробнее](#deepin) |
+| Eitr Linux | [сайт](https://eitr.info/) | Arch Linux | Бразилия | [подробнее](#eitr-linux) |
 | ELEGANCE | [сайт](https://tuxnmix.org/elegance/) | Arch Linux, Manjaro | Франция | [подробнее](#elegance) |
 | elementary OS | [сайт](https://elementary.io/) | Debian, Ubuntu (LTS) | США | [подробнее](#elementary-os) |
 | EndeavourOS | [сайт](https://endeavouros.com/) | Arch Linux | Нидерланды | [подробнее](#endeavouros) |
@@ -186,6 +187,16 @@
 - **Рабочий стол:** Deepin
 - **Категория:** Desktop
 - **Описание:** deepin (ранее Deepin, Linux Deepin, Hiweed GNU/Linux) — дистрибутив на базе Debian (до версии 15, выпущенной в конце 2015 года, он основывался на Ubuntu), цель которого — элегантная, удобная и надёжная операционная система. Помимо лучшего из мира открытого кода, проект создал собственную среду рабочего стола DDE (Deepin Desktop Environment) на базе Qt и уделяет большое внимание интуитивному дизайну. Собственные приложения — Deepin Software Centre, DMusic, DPlayer и другие — рассчитаны на обычного пользователя. Благодаря простоте установки и использования deepin может стать хорошей альтернативой Windows для офиса и дома.
+
+</details>
+
+<details id="eitr-linux">
+<summary><b>Eitr Linux</b></summary>
+
+- **Архитектура:** x86_64
+- **Рабочий стол:** Hyprland, Quickshell
+- **Категория:** Desktop
+- **Описание:** Eitr Linux — независимый дистрибутив на основе Arch Linux с рабочим столом на базе Hyprland (Wayland) и собственной оболочки Quickshell, рассчитанным на управление с клавиатуры. Вместо Live-режима ISO загружается в автономный текстовый установщик (UEFI, x86_64), который примерно за минуту ставит готовую графическую систему. Поддерживаются три режима работы с окнами — Tiling, Scrolling и Windowed, единый стиль панели, меню Walker, центра управления и уведомлений, 27 тем (включая светлые), редактор тем по картинке и магазин Eitr Store с плагинами и темами. Для разработчиков предустановлены Kitty, Zsh, tmux, Neovim с LazyVim, Git, Lazygit и Docker, а Claude Code, Codex, Gemini CLI и другие ИИ-ассистенты ставятся по желанию. В комплекте также Steam (GameMode, MangoHud, gamescope, авто-HDR), RetroArch, GeForce NOW, Sunshine/Moonlight и 12 офлайн-игр. System Update проверяет новости Arch Linux и делает снимок Btrfs перед обновлением, загрузочный guard откатывает неудачные обновления, а Check This PC и отчёты о сбоях помогают с диагностикой. Код открыт под GPL-3.0-or-later, оформление — CC BY 4.0; текущая версия 0.8.2 «Muninn» — публичная бета.
 
 </details>
 
