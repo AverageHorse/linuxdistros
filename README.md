@@ -27,18 +27,18 @@
 | Lilidog | [сайт](https://sourceforge.net/projects/lilidog/) | Debian (Stable) | США | [подробнее](#lilidog) |
 | Linux Lite | [сайт](https://www.linuxliteos.com/) | Debian, Ubuntu (LTS) | Новая Зеландия | [подробнее](#linux-lite) |
 | Linux Mint | [сайт](https://linuxmint.com/) | Debian, Ubuntu (LTS) | Ирландия | [подробнее](#linux-mint) |
-| Logilocky AI Linux | [сайт](https://nixovena.org/logilocky/) | ● | ● | [подробнее](#logilocky-ai-linux) |
+| Logilocky AI Linux | [сайт](https://nixovena.org/logilocky/) | Debian | ● | [подробнее](#logilocky-ai-linux) |
 | LumaOS | [сайт](https://lumaoslinux.org/) | Ubuntu | Бразилия | [подробнее](#lumaos) |
-| Lumina Linux | [сайт](https://luminalinux.org/) | ● | ● | [подробнее](#lumina-linux) |
+| Lumina Linux | [сайт](https://luminalinux.org/) | Arch Linux | ● | [подробнее](#lumina-linux) |
 | Mabox Linux | [сайт](https://maboxlinux.org/) | Arch Linux, Manjaro | Польша | [подробнее](#mabox-linux) |
 | Manjaro Linux | [сайт](https://manjaro.org/) | Arch Linux | Австрия, Франция, Германия | [подробнее](#manjaro-linux) |
-| Maze Linux | [сайт](https://mazelinux.berkkucukk.com.tr/) | ● | ● | [подробнее](#maze-linux) |
+| Maze Linux | [сайт](https://mazelinux.berkkucukk.com.tr/) | Arch Linux | Турция | [подробнее](#maze-linux) |
 | Melawy Linux | [сайт](https://melawy.ru/) | Arch Linux | Россия | [подробнее](#melawy-linux) |
 | MX Linux | [сайт](https://mxlinux.org/) | Debian (Stable), antiX | Греция, США | [подробнее](#mx-linux) |
 | NawaOS | [сайт](https://nawaos.com/) | Debian (Stable) | Бахрейн | [подробнее](#nawaos) |
 | Nebula Linux | [Github](https://nebula-linux-os.github.io/Nebula-Linux/) | Arch Linux, Debian (Stable) | Индия | [подробнее](#nebula-linux) |
 | Neko-Void | [сайт](https://neko-void.sourceforge.io/) | Void | Венесуэла | [подробнее](#neko-void) |
-| Nightframe Linux | [сайт](https://nightframe.site/) | ● | ● | [подробнее](#nightframe-linux) |
+| Nightframe Linux | [сайт](https://nightframe.site/) | Ubuntu (LTS) | ● | [подробнее](#nightframe-linux) |
 | Nobara Project | [сайт](https://nobaraproject.org/) | Fedora | США | [подробнее](#nobara-project) |
 | Nyarch Linux | [сайт](https://nyarchlinux.moe/) | Arch Linux | Италия | [подробнее](#nyarch-linux) |
 | Omarchy | [сайт](https://omarchy.org/) | Arch Linux | Дания | [подробнее](#omarchy) |
@@ -62,7 +62,7 @@
 | Ultramarine Linux | [сайт](https://ultramarine-linux.org/) | Fedora | Таиланд | [подробнее](#ultramarine-linux) |
 | VailuxOS | [сайт](https://www.vailux.de/) | Debian, Ubuntu (LTS) | Германия | [подробнее](#vailuxos) |
 | Vendefoul Wolf | [сайт](https://vendefoul-wolf-linux.sourceforge.io/) | Devuan | Испания | [подробнее](#vendefoul-wolf) |
-| WASD | [сайт](https://wasd.run/) | ● | ● | [подробнее](#wasd) |
+| WASD | [сайт](https://wasd.run/) | Fedora (Kinoite), Bazzite | США | [подробнее](#wasd) |
 | Ximper Linux | [сайт](https://ximperlinux.ru/) | ALT | Россия | [подробнее](#ximper-linux) |
 | XPQ4 | [сайт](https://xpq4.sourceforge.io/) | Debian (Stable) | ● | [подробнее](#xpq4) |
 | Zorin OS | [сайт](https://zorin.com/os/) | Debian, Ubuntu (LTS) | Ирландия | [подробнее](#zorin-os) |
@@ -342,9 +342,9 @@
 <details id="logilocky-ai-linux">
 <summary><b>Logilocky AI Linux</b></summary>
 
-- **Архитектура:** ●
-- **Рабочий стол:** ●
-- **Категория:** ●
+- **Архитектура:** x86_64
+- **Рабочий стол:** MATE
+- **Категория:** Desktop, Large Language Model, Live Medium
 - **Описание:** Logilocky AI Linux — дистрибутив Linux на основе Debian, созданный для запуска автономных моделей ИИ. Его цель — дать разработчикам ИИ подходящую среду, сделать инструменты ИИ легкодоступными и предложить простой опыт для новичков в Linux. Дистрибутив поставляет настроенные параметры ядра, оптимизированные под ИИ-нагрузки, и собственную богатую экосистему настольных приложений, созданных с нуля для Logilocky: повседневные инструменты, ИИ-утилиты, управление пакетами и системой, офисные задачи, безопасность и конфиденциальность. Установка выполняется стандартным установщиком Debian, рабочий стол — MATE; доступен Live-режим, позволяющий протестировать систему перед установкой.
 
 </details>
@@ -362,10 +362,10 @@
 <details id="lumina-linux">
 <summary><b>Lumina Linux</b></summary>
 
-- **Архитектура:** ●
-- **Рабочий стол:** ●
-- **Категория:** ●
-- **Описание:** Lumina Linux сочетает свежесть rolling-релиза с надёжностью и контролем, которых ждут от критически важной операционной системы. Проект придерживается принципа KISS (Keep It Simple, Stupid): никаких запутанных слоёв конфигурации и лишних фоновых демонов — система прямолинейна, прозрачна и читает простые текстовые файлы; изменяйте, проверяйте и распространяйте её с полной свободой. Дистрибутив оснащён специально настроенным ядром Zen для повышения пропускной способности и снижения задержек, а также расширенным управлением памятью, рассчитанным на многосокетные системы и высоконагруженные установки при минимуме фоновых служб. Системная база Lumina привязана к определённым датам в архиве Arch Linux через CDN Cloudflare — это обеспечивает устойчивость к сбоям вышестоящих зеркал; критические обновления и пользовательские исправления криптографически подписываются и поставляются из собственного центрального репозитория. По сути Lumina Linux — это исторические снимки репозитория: всю систему можно заморозить, разморозить или откатить к нужной дате с помощью конфигураций pacman, так что обновление никогда не застанет врасплох и не нарушит рабочую настройку.
+- **Архитектура:** x86_64
+- **Рабочий стол:** KDE Plasma
+- **Категория:** Desktop, Live Medium, Server
+- **Описание:** Lumina Linux сочетает свежесть rolling-релиза с надёжностью и контролем, которых ждут от критически важной операционной системы. Проект придерживается принципа KISS (Keep It Simple, Stupid): никаких запутанных слоёв конфигурации и лишних фоновых демонов — система прямолинейна, прозрачна и читает простые текстовые файлы; изменяйте, проверяйте и распространяйте её с полной свободой. Дистрибутив оснащён специально настроенным ядром Zen для повышения пропускной способности и снижения задержек, а также расширенным управлением памятью, рассчитанным на многосокетные системы и высоконагруженные установки при минимуме фоновых служб. Системная база Lumina привязана к определённым датам в архиве Arch Linux через CDN Cloudflare — это обеспечивает устойчивость к сбоям вышестоящих зеркал; критические обновления и пользовательские исправления криптографически подписываются и поставляются из собственного центрального репозитория. По сути Lumina Linux — это исторические снимки репозитория: всю систему можно заморозить, разморозить или откатить к нужной дате с помощью конфигураций pacman, так что обновление никогда не застанет врасплох и не нарушит рабочую настройку. Выпускается в редакциях Lumina Workstation (рабочая станция с KDE Plasma 6) и Lumina Server (серверная редакция).
 
 </details>
 
@@ -392,9 +392,9 @@
 <details id="maze-linux">
 <summary><b>Maze Linux</b></summary>
 
-- **Архитектура:** ●
-- **Рабочий стол:** ●
-- **Категория:** ●
+- **Архитектура:** x86_64
+- **Рабочий стол:** KDE Plasma
+- **Категория:** Desktop, Large Language Model, Live Medium, Privacy, Security
 - **Описание:** Maze Linux — настольный дистрибутив, ориентированный на безопасность, конфиденциальность и искусственный интеллект и созданный на базе Arch Linux. Он поставляется с защищённым рабочим столом KDE Plasma (Wayland), набором защитных инструментов и средств анонимности, а также уже настроенным и включённым локальным ИИ. Сборка не требуется.
 
 </details>
@@ -452,9 +452,9 @@
 <details id="nightframe-linux">
 <summary><b>Nightframe Linux</b></summary>
 
-- **Архитектура:** ●
-- **Рабочий стол:** ●
-- **Категория:** ●
+- **Архитектура:** x86_64
+- **Рабочий стол:** Xfce
+- **Категория:** Desktop, Gaming, Large Language Model, Live Medium
 - **Описание:** Nightframe Linux — настольный дистрибутив на базе Ubuntu 26.04 с рабочим столом Xfce (X11 по умолчанию), ориентированный на игры, локальный ИИ и конфиденциальность. В версии 1.0 «Nocturne» объединены игровой стек (Steam, ProtonPlus, Protontricks, Wine, Bottles, Lutris, GameMode, Gamescope, MangoHud), локальные ИИ-инструменты на базе Ollama, фирменный центр управления, магазин Nightframe Store с каталогом Flathub (Bazaar) и приватность по умолчанию: браузер LibreWolf, UFW, AppArmor, auditd и отключённые сервисы отчётности Ubuntu. Работу игр, ИИ-моделей и профилей питания координируют собственные компоненты Nightframe Flux и Nightframe Pulse.
 
 </details>
@@ -694,8 +694,8 @@
 
 - **Архитектура:** x86_64
 - **Рабочий стол:** KDE Plasma
-- **Категория:** Desktop, Live Medium
-- **Описание:** WASD — дистрибутив для ПК-геймеров: система на базе Linux с предустановленным Steam и набором программ, необходимых для игрового компьютера. Основой служит Bazzite. Поддержка Waydroid отсутствует, поэтому запускать Android-приложения в ней нельзя. Графическая оболочка — KDE Plasma.
+- **Категория:** Desktop, Gaming, Immutable, Live Medium
+- **Описание:** WASD — дистрибутив для ПК-геймеров: неизменяемая (immutable) система на базе Bazzite (Fedora Kinoite) с предустановленным Steam и набором программ, необходимых для игрового компьютера. Steam, Battle.net, Rockstar Launcher, Epic Games, GOG Galaxy, Ubisoft Connect, Minecraft, Star Citizen и другие платформы готовы к установке. Поддержка Waydroid отсутствует, поэтому запускать Android-приложения в ней нельзя. Графическая оболочка — KDE Plasma.
 
 </details>
 
