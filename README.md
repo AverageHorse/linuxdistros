@@ -43,6 +43,7 @@
 | Nyarch Linux | [сайт](https://nyarchlinux.moe/) | Arch Linux | Италия | [подробнее](#nyarch-linux) |
 | Omarchy | [сайт](https://omarchy.org/) | Arch Linux | Дания | [подробнее](#omarchy) |
 | OmegaLinux | [Github](https://omega-linux.github.io/page/) | Arch Linux, Debian, Ubuntu (LTS) | Чили | [подробнее](#omegalinux) |
+| openKylin | [сайт](https://www.openkylin.top/index-en.html) | Debian | Китай | [подробнее](#openkylin) |
 | Oreon | [сайт](https://oreonhq.com/) | AlmaLinux | США | [подробнее](#oreon) |
 | PimersusOS | [сайт](https://pimersusos.sourceforge.io/) | Debian (Stable), MX Linux | Колумбия | [подробнее](#pimersusos) |
 | Pop!_OS | [сайт](https://system76.com/pop) | Debian, Ubuntu (LTS) | США | [подробнее](#pop-os) |
@@ -495,6 +496,16 @@
 - **Рабочий стол:** LXDE
 - **Категория:** Desktop, Live Medium, Old Computers
 - **Описание:** OmegaLinux — это дистрибутив Linux на базе Arch Linux с плавающим релизом и облегченным рабочим столом LXDE. Подходит для установки на старые компьютеры с объемом памяти всего 1 ГБ. Первоначально OmegaLinux был основан на Lubuntu, но в феврале 2026 года был перестроен на базе Arch Linux.
+
+</details>
+
+<details id="openkylin">
+<summary><b>openKylin</b></summary>
+
+- **Архитектура:** aarch64, loongarch, riscv, x86_64
+- **Рабочий стол:** Cinnamon, Cutefish, KDE Plasma, LXDE, LXQt, OpenDDE, UKUI, Xfce
+- **Категория:** Desktop, Live Medium, Server
+- **Описание:** openKylin (开放麒麟) — открытая операционная система на базе Debian, которую развивает сообщество openKylin при поддержке фонда OpenAtom (Китай). Рабочие столы — UKUI и Kylin, доступны сессии Wayland и X11, пакетный менеджер APT с собственным форматом пакетов и фирменным центром приложений, набор собственных утилит управления системой и ИИ-возможности (ИИ-помощник и расширение для браузера с пересказом страниц, вопросами и переводом). Актуальный выпуск — openKylin 3.0 SP1 (ноябрь 2026) с добавленной поддержкой арабского, корейского языков и языка дай; ветка 2.0 SP2 позиционируется как долгосрочная. Образы публикуются для x86_64, ARM64, LoongArch и RISC-V: Desktop, Server, WSL и встраиваемые платформы. Проект бесплатный, с открытым исходным кодом.
 
 </details>
 
