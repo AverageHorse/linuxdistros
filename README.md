@@ -23,6 +23,7 @@
 | GoboLinux | [сайт](https://www.gobolinux.org/) | Независимый | Бразилия | [подробнее](#gobolinux) |
 | LainOS | [сайт](https://lainos.net/) | Arch Linux | США | [подробнее](#lainos) |
 | LastOSLinux | [сайт](https://sourceforge.net/projects/lastoslinux/) | Arch Linux, CachyOS | Австралия | [подробнее](#lastoslinux) |
+| Layoff OS | [Github](https://tamiz-uddin.github.io/layoffos/) | Arch Linux | Бангладеш | [подробнее](#layoff-os) |
 | Lilidog | [сайт](https://sourceforge.net/projects/lilidog/) | Debian (Stable) | США | [подробнее](#lilidog) |
 | Linux Lite | [сайт](https://www.linuxliteos.com/) | Debian, Ubuntu (LTS) | Новая Зеландия | [подробнее](#linux-lite) |
 | Linux Mint | [сайт](https://linuxmint.com/) | Debian, Ubuntu (LTS) | Ирландия | [подробнее](#linux-mint) |
@@ -294,6 +295,16 @@
 - **Рабочий стол:** KDE Plasma
 - **Категория:** Desktop, Live Medium
 - **Описание:** LastOSLinux начинался как дистрибутив на базе Linux Mint с рабочим столом Cinnamon и целью стать удобной альтернативой Windows. В 2026 году направление было изменено: был выпущен релиз на основе CachyOS с простым рабочим столом KDE Plasma, ядром CachyOS Linux и различными унаследованными утилитами и настройками.
+
+</details>
+
+<details id="layoff-os">
+<summary><b>Layoff OS</b></summary>
+
+- **Архитектура:** x86_64
+- **Рабочий стол:** KDE Plasma
+- **Категория:** Desktop, Live Medium
+- **Описание:** Layoff OS — дистрибутив Linux на основе Arch Linux с рабочим столом KDE Plasma 6 на Wayland в оформлении Golden Gate Liquid Glass; автор — Tamiz Uddin. Единая тёмная тема охватывает Plasma, Kvantum, GTK 3/4, SDDM, Plymouth и анимированный загрузочный экран, а прозрачность панелей и окон настраивается (Clear, Frosted, Tinted, Reduce Transparency). В комплекте глобальное меню, док, виджет LivePill и собственные приложения: Layoff Lounge с генератором отговорок и переключателем юмора, Ask (палитра команд и лаунчер), Modes, Ghost Mode, Performance, Software Update, Developer Setup и DropShelf. Установка — из Live-сеанса через Calamares (профили Minimal, Standard и Developer, опциональное шифрование LUKS, установка GRUB); поддерживаются UEFI и legacy BIOS. Обновления и собственные пакеты приходят через pacman из подписанного репозитория `[layoffos]`; на старых GPU и при низком заряде автоматически включается Lite-режим, есть zram и systemd-oomd. Образ ISO (~2,5 ГБ) — для x86_64.
 
 </details>
 
