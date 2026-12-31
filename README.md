@@ -29,6 +29,7 @@
 | Linux Lite | [сайт](https://www.linuxliteos.com/) | Debian, Ubuntu (LTS) | Новая Зеландия | [подробнее](#linux-lite) |
 | Linux Mint | [сайт](https://linuxmint.com/) | Debian, Ubuntu (LTS) | Ирландия | [подробнее](#linux-mint) |
 | Logilocky AI Linux | [сайт](https://nixovena.org/logilocky/) | Debian | ● | [подробнее](#logilocky-ai-linux) |
+| LuluLinux | [сайт](https://lululinux.org/) | Независимый | ● | [подробнее](#lululinux) |
 | LumaOS | [сайт](https://lumaoslinux.org/) | Ubuntu | Бразилия | [подробнее](#lumaos) |
 | Lumina Linux | [сайт](https://luminalinux.org/) | Arch Linux | ● | [подробнее](#lumina-linux) |
 | Mabox Linux | [сайт](https://maboxlinux.org/) | Arch Linux, Manjaro | Польша | [подробнее](#mabox-linux) |
@@ -357,6 +358,16 @@
 - **Рабочий стол:** MATE
 - **Категория:** Desktop, Large Language Model, Live Medium
 - **Описание:** Logilocky AI Linux — дистрибутив Linux на основе Debian, созданный для запуска автономных моделей ИИ. Его цель — дать разработчикам ИИ подходящую среду, сделать инструменты ИИ легкодоступными и предложить простой опыт для новичков в Linux. Дистрибутив поставляет настроенные параметры ядра, оптимизированные под ИИ-нагрузки, и собственную богатую экосистему настольных приложений, созданных с нуля для Logilocky: повседневные инструменты, ИИ-утилиты, управление пакетами и системой, офисные задачи, безопасность и конфиденциальность. Установка выполняется стандартным установщиком Debian, рабочий стол — MATE; доступен Live-режим, позволяющий протестировать систему перед установкой.
+
+</details>
+
+<details id="lululinux">
+<summary><b>LuluLinux</b></summary>
+
+- **Архитектура:** x86_64
+- **Рабочий стол:** Lulu
+- **Категория:** Desktop, Live Medium
+- **Описание:** LuluLinux — независимый дистрибутив Linux с собственным тайловым Wayland-композитором и оболочкой рабочего стола Lulu, собственной системой инициализации lulu-init (есть также редакция на systemd) и пакетным менеджером LPM с графическим центром приложений. Поддерживаются прокручиваемый тайлинг, плавающие окна и Mixed Mode, обзор Filmstrip, режимы Card Mode и Board Mode, 15 тем с радиальным выбором, HDR10, VRR и дробное масштабирование, вход по паролю, отпечатку пальца или ИК-узнаванию лица и собственный протокол удалённого рабочего стола LRP. В комплекте собственные приложения — терминал Lulu Term, текстовый браузер Lulu TUI, файловый менеджер Lulu Files, браузер Lulu Web, Lulu Photos, Lulu IRC и другие, — а также Flatpak и Gamescope. В экосистему входят Lulu-DeX (Android-смартфон в роли рабочего стола), Lulu-TV (интерфейс для телевизора) и мобильная редакция для Motorola Edge+ 2022. Образы x86_64 (Linux 7.4) доступны в редакциях с systemd и lulu-init; проект развивается как rolling-релиз.
 
 </details>
 
