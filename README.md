@@ -59,6 +59,7 @@
 | SweetPotatoOs | [сайт](https://sweetpotatos.sourceforge.io/) | Arch Linux | Франция | [подробнее](#sweetpotatoos) |
 | ThorOS | [сайт](https://www.yggdrasilai.org/) | Debian (Stable) | США | [подробнее](#thoros) |
 | TileOS | [сайт](https://tile-os.com/) | Debian (Stable) | Россия | [подробнее](#tileos) |
+| Tokamak | [сайт](https://tokam.ac/) | KDE Linux | Италия | [подробнее](#tokamak) |
 | TROMjaro | [сайт](https://www.tromjaro.com/) | Arch Linux, Manjaro | Испания | [подробнее](#tromjaro) |
 | TUXEDO OS | [сайт](https://www.tuxedocomputers.com/os) | Debian (Testing), Ubuntu (LTS) | Германия | [подробнее](#tuxedo-os) |
 | Ultramarine Linux | [сайт](https://ultramarine-linux.org/) | Fedora | Таиланд | [подробнее](#ultramarine-linux) |
@@ -659,6 +660,16 @@
 - **Рабочий стол:** miracle-wm, niri, Qtile, River, Sway
 - **Категория:** Desktop, Live Medium
 - **Описание:** TileOS — настольный дистрибутив Linux на базе Debian с несколькими тайловыми Wayland-композиторами, включая Sway, River, Qtile и miracle-wm. Он основан на последней стабильной версии Debian, при этом некоторые пакеты (например, графические драйверы Mesa) взяты из репозитория Debian Testing. Дистрибутив поставляется с множеством драйверов устройств и несвободных прошивок в базовой системе, оптимизациями производительности и системными настройками, дополнительными репозиториями для программ, отсутствующих в Debian (OnlyOffice, VirtualBox, LibreWolf, Visual Studio Code, Brave), а также установщиком Calamares.
+
+</details>
+
+<details id="tokamak">
+<summary><b>Tokamak</b></summary>
+
+- **Архитектура:** x86_64
+- **Рабочий стол:** KDE Plasma
+- **Категория:** Desktop, Immutable, Live Medium
+- **Описание:** Tokamak — форк KDE Linux, который поддерживает KDE-разработчик Niccolò Venerandi (niccolove); цель проекта — улучшить Plasma и затем перенести изменения в upstream. Tokamak распространяется как системное расширение (systemd-sysext) к KDE Linux (сборка на основе пакетов Arch Linux с неизменяемой системой, атомарными обновлениями и только Wayland-сессией) и включает 670 исправлений ошибок, 681 новую функцию, оптимизации памяти (около 357 МБ в Plasma при первом входе против 830 МБ у KDE Linux) и обновлённый дизайн (Frost, Pastel, Glaze, Veil, Motion, новые иконки и виджеты). В комплекте собственные приложения: творческая среда Plasma Studio (видео, фото, векторная графика и 3D), офисный пакет Tokamak Office на движке LibreOffice (Writer, Calc, Impress) и набор Merkuro (календарь, почта, контакты). Установка — с Live-USB через установщик KDE Linux (UEFI, x86_64); ISO-образ занимает 8,7 ГБ, исходный код и репозитории опубликованы на tokam.ac/source.
 
 </details>
 
